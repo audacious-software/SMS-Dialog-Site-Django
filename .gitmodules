@@ -52,3 +52,6 @@
 [submodule "simple_content"]
 	path = simple_content
 	url = https://github.com/bric-digital/Simple-Content-Django.git
+[submodule "simple_messaging_matrix"]
+	path = simple_messaging_matrix
+	url = https://github.com/bric-digital/Simple-Messaging-Matrix.git
